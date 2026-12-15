@@ -14,8 +14,9 @@ import stat
 from pathlib import Path
 
 LINE = (
-    "I finished it Tuesday, then spent two days making it look like it "
-    "took until Friday — and somehow that part ran long."
+    "Honestly, I opened one 'quick' video before starting it on Monday; "
+    "it's now Thursday and I can rebuild a boat engine, despite not "
+    "owning a boat."
 )
 
 
